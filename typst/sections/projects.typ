@@ -2,7 +2,7 @@
 
 #let project_entry(project) = {
   two_col(
-    text(weight: "bold")[#project.name],
+    text(weight: theme.header_weight)[#project.name],
     text(size: theme.small_size, fill: theme.muted)[#project.link],
   )
 

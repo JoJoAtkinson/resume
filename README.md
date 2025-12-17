@@ -31,6 +31,7 @@ Sample profiles included: `default`, `example-data`.
 - `typst/sections/*.typ`: Rendering logic per section.
 - `typst/data/base.typ`: Stable data (your history).
 - `typst/profiles/*.typ`: Per-job “overlay” (summary/skills/focus).
+- `typst/fonts/`: Vendored fonts used by the builder (if present).
 - `dist/`: Built PDFs (gitignored).
 - `imports/`: One-time import outputs (gitignored).
 

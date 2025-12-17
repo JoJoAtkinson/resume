@@ -2,7 +2,7 @@
 
 #let education_entry(edu) = {
   let left = [
-    #text(weight: "bold")[#edu.degree]
+    #text(weight: theme.header_weight)[#edu.degree]
     #text(fill: theme.muted)[#(" — " + edu.school)]
     #if edu.location != none and edu.location != "" { text(fill: theme.muted)[#(" · " + edu.location)] }
   ]

@@ -3,8 +3,7 @@
   target_title: "Principal Software Engineer / Technical Lead",
 
   summary: (
-    "Principal software engineer and technical lead with 15+ years building full-stack products, data platforms, and cloud services.",
-    "Experienced in .NET/.NET Core (11 years), SQL optimization, Spark/Delta Lake, Azure/AWS, and mentoring engineers in Agile environments.",
+    [Highly experienced full-stack software engineer with a Penn State Master’s degree and over 15 years of expertise in leading front-end and back-end development within collaborative team environments. Proficient in *.NET/.NET Core (11 years)* and *cloud-based distributed systems (4 years)*. Known for delivering critical solutions rapidly, mentoring team growth in an Agile environment, and excelling in UI/UX design and server-side logic. Adept at solving intricate problems and passionate about innovation. Ideal for organizations seeking excellence in developing cutting-edge, customer-centric products through collaborative team efforts.],
   ),
 
   highlight_skills: (

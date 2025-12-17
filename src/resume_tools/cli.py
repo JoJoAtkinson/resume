@@ -31,6 +31,14 @@ def _require_typst() -> str:
     )
 
 
+def _typst_project_args(root: pathlib.Path) -> list[str]:
+    args = ["--root", str(root)]
+    fonts_dir = root / "typst" / "fonts"
+    if fonts_dir.is_dir():
+        args.extend(["--font-path", str(fonts_dir)])
+    return args
+
+
 def _slugify_profile(name: str) -> str:
     name = name.strip().lower()
     name = re.sub(r"[^a-z0-9_-]+", "-", name)
@@ -100,7 +108,7 @@ def _cmd_build(args: argparse.Namespace) -> int:
     typst = _require_typst()
     mode = "watch" if args.watch else "compile"
 
-    _run([typst, mode, "--root", str(root), str(wrapper), str(out_path)], cwd=root)
+    _run([typst, mode, *_typst_project_args(root), str(wrapper), str(out_path)], cwd=root)
 
     if args.open:
         if sys.platform == "darwin":
@@ -128,7 +136,7 @@ def _cmd_build_all(args: argparse.Namespace) -> int:
     for profile in profiles:
         wrapper = _write_wrapper(root, profile)
         out_path = out_dir / f"{profile}.pdf"
-        _run([typst, "compile", "--root", str(root), str(wrapper), str(out_path)], cwd=root)
+        _run([typst, "compile", *_typst_project_args(root), str(wrapper), str(out_path)], cwd=root)
         print(f"Built {out_path.relative_to(root)}")
     return 0
 

@@ -1,10 +1,12 @@
 #let theme = (
-  font: "Arial",
-  body_size: 10pt,
+  font: "Source Sans 3",
+  body_size: 10.5pt,
   small_size: 9.5pt,
   section_size: 10.5pt,
   name_size: 20pt,
   title_size: 12pt,
+  header_weight: 600,
+  leading: 0.7em,
 
   text: rgb("#111111"),
   muted: rgb("#777777"),
@@ -13,14 +15,15 @@
   bullet: "•",
 )
 
-#let apply_theme() = {
+#let apply_theme(body) = {
   set page(
     paper: "us-letter",
     margin: (top: 0.55in, bottom: 0.55in, left: 0.75in, right: 0.75in),
   )
   set text(font: theme.font, size: theme.body_size, fill: theme.text)
-  set par(leading: 0.6em)
+  set par(leading: theme.leading)
   set list(tight: true, marker: theme.bullet, indent: 1.25em, body-indent: 0.25em)
+  body
 }
 
 #let present(value) = value != none and value != ""
@@ -45,7 +48,7 @@
 )
 
 #let section_heading(title) = {
-  align(center, text(size: theme.section_size, weight: "bold")[#upper(title)])
+  align(center, text(size: theme.section_size, weight: theme.header_weight)[#upper(title)])
   v(6pt)
 }
 

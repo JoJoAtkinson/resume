@@ -25,7 +25,7 @@
 
 #let experience_entry(role, profile) = {
   let left = [
-    #text(weight: "bold")[#role.title]
+    #text(weight: theme.header_weight)[#role.title]
     #text(fill: theme.muted)[#(" — " + role.company)]
     #if role.location != none and role.location != "" { text(fill: theme.muted)[#(" · " + role.location)] }
   ]
@@ -55,8 +55,8 @@
     let intro = _company_intro(group.company)
     if intro != none {
       two_col(
-        text(weight: "bold")[#(group.company + (if group.location != none and group.location != "" { ", " + group.location } else { "" }))],
-        text(weight: "bold")[#format_dates(group.roles.at(0).dates)],
+        text(weight: theme.header_weight)[#(group.company + (if group.location != none and group.location != "" { ", " + group.location } else { "" }))],
+        text(weight: theme.header_weight)[#format_dates(group.roles.at(0).dates)],
       )
       text(fill: theme.muted)[#intro]
       v(8pt)
