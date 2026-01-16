@@ -3,5 +3,5 @@
 } else {
   set par(justify: true)
   profile.summary.join(" ")
-  v(10pt)
+  v(8pt)
 }

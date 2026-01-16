@@ -3,7 +3,7 @@
 #let _matches_focus(tags, focus) = tags.any(tag => focus.contains(tag))
 
 #let _company_intro(company) = if company == "CarMax" {
-  "Leading retailer of used cars in the U.S., providing customers with a seamless car-buying experience through innovative technology and transparent processes."
+  "Leading U.S. retailer of used cars, delivering seamless buying experiences through innovative technology."
 } else if company == "Capital One" {
   "Financial holding company that engages in the provision of financial products and services."
 } else {
@@ -25,7 +25,7 @@
 
 #let experience_entry(role, profile) = {
   let left = [
-    #text(weight: theme.header_weight)[#role.title]
+    #text(size: 11pt, weight: theme.header_weight)[#role.title]
     #text(fill: theme.muted)[#(" — " + role.company)]
     #if role.location != none and role.location != "" { text(fill: theme.muted)[#(" · " + role.location)] }
   ]
@@ -34,7 +34,7 @@
 
   let bullets = _select_bullets(role.bullets, profile.focus_tags, profile.max_bullets_per_role)
   list(..bullets.map(b => [#b.text]))
-  v(6pt)
+  v(4pt)
 }
 
 #let experience_section(experience, profile) = if experience == none or experience.len() == 0 {
@@ -53,13 +53,14 @@
 
   for group in grouped {
     let intro = _company_intro(group.company)
+    
     if intro != none {
       two_col(
-        text(weight: theme.header_weight)[#(group.company + (if group.location != none and group.location != "" { ", " + group.location } else { "" }))],
-        text(weight: theme.header_weight)[#format_dates(group.roles.at(0).dates)],
+        text(size: 14pt, weight: theme.header_weight)[#(group.company + (if group.location != none and group.location != "" { ", " + group.location } else { "" }))],
+        text(size: 14pt, weight: theme.header_weight)[#format_dates(group.roles.at(0).dates)],
       )
       text(fill: theme.muted)[#intro]
-      v(8pt)
+      v(4pt)
     }
 
     for (idx, role) in group.roles.enumerate() {
@@ -67,6 +68,11 @@
         v(2pt)
       }
       experience_entry(role, profile)
+      
+      // Page break after first Capital One position (Principal Software Engineer)
+      if group.company == "Capital One" and idx == 0 {
+        pagebreak()
+      }
     }
   }
   v(2pt)

@@ -16,9 +16,13 @@
       location: "Richmond, VA",
       dates: "Sep 2023 – Present",
       bullets: (
-        (text: "Modernized critical infrastructure for Core Processing Systems (CPS), improving performance by 8% and enhancing maintainability.", tags: ("core", "infra", "performance")),
-        (text: "Created roadmap and led Azure ML PoC for model drift detection, establishing a scalable foundation without third-party tools and launching project kickoff.", tags: ("core", "ml", "architecture")),
-        (text: "Modernized model endpoints and pipelines and implemented A/B testing to support Data Science model deployment.", tags: ("core", "ml", "testing")),
+        (text: "Built a custom CNN seat-counting model with attention gating and validity scoring that improved classification accuracy from 88% (LLM baseline) to 98% across seat capacity categories (5-9 seats) on a held-out test set, with deterministic inference for production deployment.", tags: ("core", "ml", "architecture", "performance")),
+        (text: "Reduced training time 66% (6h→2h) and inference cost 82% by optimizing model architecture and training pipeline, establishing a reusable CV pattern adopted for future projects.", tags: ("core", "ml", "performance", "architecture")),
+        (text: "Shipped ML serving and routing framework with auto-generated endpoint configurations for LLM and CNN workloads, reducing repeated integration work and accelerating new model onboarding.", tags: ("core", "ml", "architecture", "backend")),
+        (text: "Launched OfferWatch (June 2025; 1.6M enrolled, 22K MAU); led core service implementation and Core Pricing Systems (CPS) service bus integration testing, resolving a duplicate-message defect that prevented downstream data corruption.", tags: ("core", "backend", "product", "data")),
+        (text: "Identified critical Out of Memory issue (Byte64 vs Multipart) for Digital Merch team and provided implementation guidance to CV team, demonstrating strong cross-functional technical expertise.", tags: ("ml", "leadership", "backend")),
+        (text: "Created roadmap and led Azure ML PoC for model drift detection, establishing a scalable foundation without third-party tools and launching project kickoff.", tags: ("ml", "architecture", "data")),
+        (text: "Modernized critical infrastructure for Core Processing Systems (CPS), improving performance by 8% and enhancing maintainability.", tags: ("infra", "performance", "backend")),
       ),
     ),
     (
@@ -27,7 +31,6 @@
       location: "Richmond, VA",
       dates: "Jun 2022 – Sep 2023",
       bullets: (
-        (text: "Collaborated across teams to adopt Delta Lake, propelling the campaign management platform years ahead of enterprise modernization goals.", tags: ("core", "data", "architecture")),
         (text: "Led migration of the campaign management platform from EMR to AWS Glue serverless, reducing the project timeline by 25%.", tags: ("core", "data", "infra")),
         (text: "Mentored engineers in the technical development program (college grads), supporting promotions out of the program.", tags: ("core", "leadership")),
         (text: "Modernized the legacy Spark workflow management library, reducing the codebase by 58%.", tags: ("core", "data", "architecture")),
@@ -39,7 +42,6 @@
       location: "Richmond, VA",
       dates: "Dec 2020 – Jun 2022",
       bullets: (
-        (text: "Helped transform the team from tech-support work to software engineering and product development.", tags: ("core", "leadership", "product")),
         (text: "Built a SQL parser to model and convert SQL from Snowflake to Spark SQL, reducing batch jobs by 50%.", tags: ("core", "data", "backend")),
         (text: "Researched Delta Lake optimization for complex joins on ~5TB across six datasets, boosting performance 800% and reducing runtime from 90 to 10 minutes.", tags: ("core", "data", "performance")),
         (text: "Led technical debt management in big data automation, slashing software engineering support tasks by 95%.", tags: ("core", "infra", "leadership")),

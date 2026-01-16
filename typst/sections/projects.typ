@@ -14,7 +14,7 @@
     list(..project.bullets.map(b => [#b]))
   }
 
-  v(6pt)
+  v(4pt)
 }
 
 #let projects_section(projects, profile) = if projects == none or projects.len() == 0 {

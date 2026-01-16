@@ -2,7 +2,7 @@
 
 #let header(person, profile) = {
   align(center, text(size: theme.name_size, weight: theme.header_weight)[#person.name])
-  v(4pt)
+  v(2pt)
 
   let linkedin = if present(person.linkedin) {
     link(person.linkedin)[#text(fill: theme.link)[#underline[LinkedIn Profile]]]
@@ -17,11 +17,11 @@
   )
   v(2pt)
   line(length: 100%, stroke: (paint: theme.rule, thickness: 1pt))
-  v(10pt)
+  v(4pt)
 
   if profile.target_title != none and profile.target_title != "" {
     let title = profile.target_title.replace(" / ", " | ")
     align(center, text(size: theme.title_size, weight: theme.header_weight)[#title])
-    v(10pt)
+    v(4pt)
   }
 }

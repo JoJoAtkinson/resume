@@ -1,7 +1,7 @@
 #let theme = (
   font: "Source Sans 3",
   body_size: 10.5pt,
-  small_size: 9.5pt,
+  small_size: 12pt,
   section_size: 10.5pt,
   name_size: 20pt,
   title_size: 12pt,
@@ -18,7 +18,7 @@
 #let apply_theme(body) = {
   set page(
     paper: "us-letter",
-    margin: (top: 0.55in, bottom: 0.55in, left: 0.75in, right: 0.75in),
+    margin: (top: 0.5in, bottom: 0.55in, left: 1.0in, right: 1.0in),
   )
   set text(font: theme.font, size: theme.body_size, fill: theme.text)
   set par(leading: theme.leading)
@@ -49,7 +49,7 @@
 
 #let section_heading(title) = {
   align(center, text(size: theme.section_size, weight: theme.header_weight)[#upper(title)])
-  v(6pt)
+  v(4pt)
 }
 
 #let format_dates(dates) = {
