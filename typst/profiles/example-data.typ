@@ -16,6 +16,5 @@
   ),
 
   focus_tags: ("data", "ml", "performance", "leadership"),
-  max_bullets_per_role: 4,
+  max_bullets_per_role: 5,
 )
-

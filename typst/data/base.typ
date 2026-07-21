@@ -16,13 +16,11 @@
       location: "Richmond, VA",
       dates: "Sep 2023 – Present",
       bullets: (
-        (text: "Built a custom CNN seat-counting model with attention gating and validity scoring that improved classification accuracy from 88% (LLM baseline) to 98% across seat capacity categories (5-9 seats) on a held-out test set, with deterministic inference for production deployment.", tags: ("core", "ml", "architecture", "performance")),
-        (text: "Reduced training time 66% (6h→2h) and inference cost 82% by optimizing model architecture and training pipeline, establishing a reusable CV pattern adopted for future projects.", tags: ("core", "ml", "performance", "architecture")),
-        (text: "Shipped ML serving and routing framework with auto-generated endpoint configurations for LLM and CNN workloads, reducing repeated integration work and accelerating new model onboarding.", tags: ("core", "ml", "architecture", "backend")),
-        (text: "Launched OfferWatch (June 2025; 1.6M enrolled, 22K MAU); led core service implementation and Core Pricing Systems (CPS) service bus integration testing, resolving a duplicate-message defect that prevented downstream data corruption.", tags: ("core", "backend", "product", "data")),
-        (text: "Identified critical Out of Memory issue (Byte64 vs Multipart) for Digital Merch team and provided implementation guidance to CV team, demonstrating strong cross-functional technical expertise.", tags: ("ml", "leadership", "backend")),
-        (text: "Created roadmap and led Azure ML PoC for model drift detection, establishing a scalable foundation without third-party tools and launching project kickoff.", tags: ("ml", "architecture", "data")),
-        (text: "Modernized critical infrastructure for Core Processing Systems (CPS), improving performance by 8% and enhancing maintainability.", tags: ("infra", "performance", "backend")),
+        (text: "Saved approximately $220K annually by delivering a 99% F1 signature-detection model that replaced an LLM-based approach.", tags: ("core", "ml", "performance", "product")),
+        (text: "Improved automated vehicle seat counting to 96% F1 by building a dual-head CNN with feature gating, reducing misrepresentation and legal risk from incorrect listings.", tags: ("core", "ml", "architecture", "product")),
+        (text: "Owned the mission-critical Offers & Pricing pipeline powering CarMax's customer portal (instant offers and sticker pricing), delivering 99.9% uptime while handling hundreds of requests per second at peak.", tags: ("core", "backend", "product", "performance")),
+        (text: "Delivered immediate business value by building a reusable LLM pipeline product (prompt-pluggable, auto-provisioned endpoints), designed to swap to a lower-cost CNN as solutions matured.", tags: ("core", "ml", "architecture", "backend")),
+        (text: "Restarted and scaled the company Python Guild and coffee hours, creating a consistent venue for cross-team engineering knowledge sharing.", tags: ("core", "leadership", "product")),
       ),
     ),
     (
@@ -38,7 +36,7 @@
     ),
     (
       company: "Capital One",
-      title: "Software Engineer",
+      title: "Senior Software Engineer",
       location: "Richmond, VA",
       dates: "Dec 2020 – Jun 2022",
       bullets: (
@@ -92,7 +90,7 @@
     ),
     (
       school: "The Art Institute of Washington",
-      degree: "Bachelor of Fine Arts in Graphic Design",
+      degree: "Bachelor in Graphic Design",
       location: "",
       dates: "",
     ),

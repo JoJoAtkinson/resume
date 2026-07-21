@@ -55,9 +55,18 @@
     let intro = _company_intro(group.company)
     
     if intro != none {
+      let first_dates = group.roles.at(0).dates
+      let last_dates = group.roles.last().dates
+      let span = if first_dates == last_dates {
+        first_dates
+      } else {
+        let end_part = first_dates.split("–").last().trim()
+        let start_part = last_dates.split("–").first().trim()
+        start_part + " – " + end_part
+      }
       two_col(
         text(size: 14pt, weight: theme.header_weight)[#(group.company + (if group.location != none and group.location != "" { ", " + group.location } else { "" }))],
-        text(size: 14pt, weight: theme.header_weight)[#format_dates(group.roles.at(0).dates)],
+        text(size: 14pt, weight: theme.header_weight)[#format_dates(span)],
       )
       text(fill: theme.muted)[#intro]
       v(4pt)

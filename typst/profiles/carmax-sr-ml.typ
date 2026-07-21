@@ -4,18 +4,17 @@
 
   // 2–3 tight sentences; tuned per job.
   summary: (
-    [AI & ML Senior Software Engineer at CarMax with expertise in designing and deploying production machine learning models, building data pipelines, and architecting scalable ML infrastructure. Proven track record of reducing model costs by 82% and training time by 66% through innovative CNN architectures, while successfully launching customer-facing products serving 1.6M+ users.],
-    [Top strength: Functional expertise in machine learning, computer vision, and distributed systems. Skilled in Python, TensorFlow, PyTorch, Azure ML, and cloud infrastructure with a focus on delivering measurable business impact through cutting-edge ML solutions.],
+    [AI/ML Senior Software Engineer with 15+ years building production software and data platforms, including ~2.5 years shipping computer vision and LLM solutions at CarMax; ~3 years engineering big-data systems at Capital One. Delivered measurable outcomes (99% F1 signature detection saving ~\$220K/year; 96% F1 vehicle seat counting) while owning a mission-critical Offers & Pricing pipeline at 99.9% uptime and 266 RPS at peak. Penn State M.S. in Software Engineering; cross-team technical leadership across ML, data, and backend domains.],
   ),
 
   // Highlighted skills/keywords for this application.
   highlight_skills: (
-    "Machine Learning & Computer Vision",
-    "CNN / LLM Architecture",
-    "Python / TensorFlow / PyTorch",
-    "Azure ML / MLOps",
-    "Data Pipelines & Engineering",
-    "Technical Leadership",
+    "Segmentation & Classification Models",
+    "PyTorch / OpenCV / YOLO",
+    "LLM Pipelines / LangChain / Python",
+    "Azure ML / MLOps / Model Endpoints",
+    "Big Data: Spark / Delta Lake / AWS Glue",
+    "Production Systems & Technical Leadership",
   ),
 
   // Used to filter tagged experience bullets (see `typst/sections/experience.typ`).
